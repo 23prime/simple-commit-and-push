@@ -1,4 +1,3 @@
-
 # Simple Commit and Push Action
 
 A simple GitHub Action that automatically commits and pushes changes in your repository.
