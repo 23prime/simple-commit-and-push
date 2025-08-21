@@ -38,4 +38,4 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check
-        run: md:check
+        run: task md:check
